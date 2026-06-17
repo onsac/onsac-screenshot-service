@@ -12,8 +12,8 @@ const R2 = new S3Client({
   region: 'auto',
   endpoint: 'https://a89c1bbf1f6717d9bd4a392662c50617.r2.cloudflarestorage.com',
   credentials: {
-    accessKeyId: '58ed43edc067c8ce47289043428789078',
-    secretAccessKey: '3fee260289e4eb2bc7ef8084049ea219aa0ab6406dcf99296ab348f4844600be',
+    accessKeyId: '4bb24189be1941a13d6f05a7b922644d',
+    secretAccessKey: '9345ac4fd78e5feea3bf2e4a2032f5c77f6127bc47c2c158ca3dd5389d0b72b7',
   },
 });
 
